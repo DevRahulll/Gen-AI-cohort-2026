@@ -15,7 +15,7 @@ const ai = new GoogleGenAI({ apiKey: GEMINI_API_KEY });
 async function main() {
     const response = await ai.models.generateContent({
         model: "gemini-2.5-flash",
-        contents: "Why is the sky blue?",
+        contents: "What is 2+2?",
     });
     console.log(response.text);
 }
